@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+    <head>
+        <title> Welcome </title>
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend> Customer Details </legend>
+                <label for="User"> Name: </label>
+                <input type="text" id="User">
+                <br><br>
+                <label for="num"> Number: </label>
+                <input type="tel" id="num" maxlength="10" required>
+                <br><br>
+                <label for="mail"> Email: </label>
+                <input type="email" id="mail">
+                <br><br>
+                <label> Pizza Name: </label>
+                <input type="checkbox" value="Simple. veg"> Simple. veg
+                <input type="checkbox" value="7 Cheese"> 7 Cheese
+                <br><br>
+                <label> Outlet City: </label>
+                <select name="Outlet">
+                    <option value="Outlet" disabled selected>--List Of Area--</option>
+                    <option value="Gota">Gota</option>
+                    <option value="Ranip">Ranip</option>
+                    <option value="Akhbarnagar">Akhbarnagar</option>
+                    <option value="Chandlodiya">Chandlodiya</option>
+                    <option value="Ghatlodiya">Ghatlodiya</option>
+                    <option value="Umiya Hall">Umiya Hall</option>
+                    <option value="K.K. Nagar">K.K. Nagar</option>
+                    <option value="Prabhat Chowk">Prabhat Chowk</option>
+                </select>
+                <br><br>
+                <label for="order"> Order Date: </label>
+                <input type="date" id="order">
+                <br><br>
+                <label for="com" align="center"> Comment: </label>
+                <textarea id="com" rows="5" cols="20"></textarea>
+                <br><br>
+            </fieldset>
+        </form>
+        <form>
+            <fieldset>
+                <legend> Scale Ordered Pizza </legend>
+                <table border="1 px" bordercolor="black" cellspacing="5 px" cellpadding="10 px">
+                    <tr>
+                        <td> Scale </td>
+                        <td> Good </td>
+                        <td> Avg. </td>
+                        <td> Bad </td>
+                    </tr>
+                    <tr>
+                        <td> Quality </td>
+                        <td> <input type="radio" name="Quality"> </td>
+                        <td> <input type="radio" name="Quality"> </td>
+                        <td> <input type="radio" name="Quality"> </td>
+                    </tr>
+                    <tr>
+                        <td> Quantity </td>
+                        <td> <input type="radio" name="Quantity"> </td>
+                        <td> <input type="radio" name="Quantity"> </td>
+                        <td> <input type="radio" name="Quantity"> </td>
+                    </tr>
+                    <tr>
+                        <td> Fressness </td>
+                        <td> <input type="radio" name="Fressness"> </td>
+                        <td> <input type="radio" name="Fressness"> </td>
+                        <td> <input type="radio" name="Fressness"> </td>
+                    </tr>
+                    <tr>
+                        <td > Overall Rating </td>
+                        <td colspan="3"> <input type="range" min="1" max="10" value="5"></td>
+                    </tr>
+                </table>
+                <br><br>
+                <input type="submit" align="center">
+            </fieldset>
+        </form>
+    </body>
+</html>

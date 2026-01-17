@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+    <head>
+        <title> Welcome </title>
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend> Login </legend>
+                <label for="User"> User Name </label>
+                <input type="text" id="User" placeholder="Name">
+                <br><br>
+                <label for="pass"> Password </label>
+                <input type="password" id="pass" minlength="8" maxlength="12" required>
+                <br><br>
+                <textarea name="msg" cols="20" rows="5">Enter Your Message </textarea>
+                <br><br>
+                <label> Select Subject: </label>
+                <input type="radio" id="c" name="DSA"> DSA 
+                <input type="radio" id="a" name="python"> Python 
+                <input type="radio" id="b" name="Probability"> Probability
+                <input type="radio" id="d" name="Full Stack"> Full Stack 
+                <input type="radio" id="e" name="Java"> Java 
+                <br><br>
+                <label for="a"> Select Author: </label> 
+                <Select name="Authorname" id="a">
+                    <option value="Authorname" selected disabled> --Select Author Name-- </option>
+                    <optgroup label="DSA">
+                        <option value="DSA">Thomas.H</option> 
+                        <option value="DSA">Robert Lafore</option> 
+                        <option value="DSA">Reema Thareja</option> 
+                        <option value="DSA">Mark Allen</option>
+                    </optgroup> 
+                    <optgroup label="Python">
+                        <option value="Python">Marks Lutz</option> 
+                        <option value="Python">Aric Matthes</option> 
+                        <option value="Python">Luciano Romalho</option> 
+                        <option value="Python">Ai sweigart</option>
+                    </optgroup>
+                    <optgroup label="Java">
+                        <option value="Java">Herbert Schildt</option> 
+                        <option value="Java">Kathy Sierra</option> 
+                        <option value="Java">Joshua Bloch</option> 
+                        <option value="Java">Paul Deitel</option>
+                    </optgroup>
+                </Select>
+                <br><br>
+                <textarea name="Comment" col="20" rows="5" placeholder="Enter Comment Of The Last Book He/She Read"></textarea>
+                <br><br>
+                <input type="submit">
+                <input type="reset">
+            </fieldset>
+        </form>
+    </body>
+</html>

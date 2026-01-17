@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+    <head>
+        <title> signUp Page </title>
+    </head>
+    <body>
+        <form method="get">
+            <fieldset>
+                <legend align="center"> Sign Up </legend>
+                <label for="Name"> Username </label>
+                <input type="text" id="Name" placeholder="Enter User Name">
+                <br><br>
+                <label for="pass"> Roll No. </label>
+                <input type="number" id="pass" minlength="8" required>
+                <br><br>
+                <label for="dept"> Semester </label>
+                <select name="Semester" id="dept">
+                    <option value="Semester" selected disabled>-- Select Semester --</option>
+                    <option value="CSE">I</option>
+                    <option value="CEA">II</option>
+                    <option value="MA">III</option>
+                    <option value="CS">IV</option>
+                    <option value="IT">V</option>
+                    <option value="AI">VII</option>
+                    <option value="A">VIII</option>
+                </select>
+                <br><br>
+                <label for="mail">Email</label>
+                <input type="email" id="mail">
+                <br><br>
+                <label for="mo"> Mobile No. </label>
+                <input type="tel" id="mo">
+                <br><br>
+                <label for="g"> Gender </label>
+                <input type="radio" name="Gender" value="Male" checked>Male
+                <input type="radio" name="Gender" value="Female" checked>Female
+                <br><br>
+                <label for="hob"> Hobbies </label>
+                <input type="checkbox" id="hob" name="Singing"> Singing
+                <input type="checkbox" id="hob" name="Dance"> Dancing
+                <input type="checkbox" id="hob" name="Music"> Music
+                <input type="checkbox" id="hob" name="Sports"> Sports
+                <input type="checkbox" id="hob" name="Gaming"> Gaming
+                <input type="checkbox" id="hob" name="Traveling"> Travelling
+                <br><br>
+                <label> Feedback: </label>
+                <textarea cols="20" rows="5" placeholder="Enter Feedback"></textarea>
+                <br><br>
+                <input type="reset">
+                <input type="Submit">
+            </fieldset>
+        </form>
+    </body>
+</html>

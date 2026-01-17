@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+    <head>
+        <title> signUp Page </title>
+    </head>
+    <body>
+        <form method="get">
+            <fieldset>
+                <legend align="center"> Sign Up </legend>
+                <label for="Name"> Username </label>
+                <input type="text" id="Name" placeholder="Enter User Name">
+                <br><br>
+                <label for="pass"> Password </label>
+                <input type="password" id="pass" minlength="8" required>
+                <br><br>
+                <label> Gender </label>
+                <input type="radio" name="Gender" value="Male">Male
+                <input type="radio" name="Gender" value="Female">Female
+                <br><br>
+                <label for="dept"> Department </label>
+                <select name="Department" id="dept">
+                    <option value="Department" selected disabled>-- Select Department --</option>
+                    <option value="CSE">CSE</option>
+                    <option value="CEA">CEA</option>
+                    <option value="MA">MA&CP</option>
+                    <option value="CS">CS&IT</option>
+                    <option value="IT">IT</option>
+                    <option value="AI">AI&ML</option>
+                </select>
+                <br><br>
+                <label> Address: </label>
+                <textarea cols="20" rows="5">Hello</textarea>
+                <br><br>
+                <label> Upload CV : </label>
+                <input type="file" accept=".pdf,.doc" name="Upload">
+                <br><br>
+                <label for="d"> Date : </label>
+                <input type="date" id="d">
+                <br><br>
+                <label for="mail">Email</label>
+                <input type="email" id="mail">
+                <br><br>
+                <input type="reset" value="Click Me">
+                <input type="Submit">
+            </fieldset>
+        </form>
+    </body>
+</html>
